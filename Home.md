@@ -1,1 +1,11 @@
 Welcome to the geral--grupo-5 wiki!
+
+# Uma breve descrição
+
+## --- Twitter ---
+
+###  Oque?
+Rede social baseado em texto limitados a 280 caracteres, os chamados "tweets", onde usuários podem compartilhar o que estão pensando, notícias e etc. 
+
+###  Como funciona?
+No Twitter é possível seguir e ser seguido, assim como interagir com os seguidores por meio de ferramentas como "favoritar" e "retweet", entre outras funcionalidades, como o popular Trending Topics que mostra os assuntos mais comentados e a mais recente ferramenta o “Fleet”.
