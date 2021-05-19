@@ -1,4 +1,3 @@
-Welcome to the geral--grupo-5 wiki!
 
 # Uma breve descrição
 
