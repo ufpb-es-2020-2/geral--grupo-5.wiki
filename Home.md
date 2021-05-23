@@ -3,7 +3,7 @@
 
 ## --- Twitter ---
 
-###  Oque?
+###  O que é?
 Rede social baseado em texto limitados a 280 caracteres, os chamados "tweets", onde usuários podem compartilhar o que estão pensando, notícias e etc. 
 
 ###  Como funciona?
