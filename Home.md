@@ -8,3 +8,5 @@ Rede social baseado em texto limitados a 280 caracteres, os chamados "tweets", o
 
 ###  Como funciona?
 No Twitter é possível seguir e ser seguido, assim como interagir com os seguidores por meio de ferramentas como "favoritar" e "retweet", entre outras funcionalidades, como o popular Trending Topics que mostra os assuntos mais comentados e a mais recente ferramenta o “Fleet”.
+
+![](https://logodownload.org/wp-content/uploads/2014/09/twitter-logo-4.png)
