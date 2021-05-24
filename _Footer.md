@@ -1,4 +1,4 @@
-# 2. História de Usuário:
+# 2. História de Usuário
 
 ## 2.1. Para o Usuário:
 
