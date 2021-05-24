@@ -12,7 +12,7 @@ b) Configurar:
  
  Como um usuário;
  Eu quero colocar minhas informações;
- Para para costumizar a aplicação. 
+ Para para customizar a aplicação. 
 
 c) Publicar:
   
